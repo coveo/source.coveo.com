@@ -2478,11 +2478,6 @@ article .container .single .tags a:hover{
     text-decoration:none;
 }
 
-.container .disqus_cont{
-    margin: 50px auto 0;
-    max-width: 850px;
-}
-
 article address {
     margin: 0;
     font-size: 0.9em;
