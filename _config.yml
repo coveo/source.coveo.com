@@ -22,10 +22,6 @@ inc:
   url:          https://www.coveo.com/
   twitter:      coveo
 
-  # Comments
-  disqus:
-    shortname:  coveordblog #false to disable
-
   # Sharing settings
   sharing:
     twitter:    true
